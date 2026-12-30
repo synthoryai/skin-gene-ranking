@@ -1,6 +1,6 @@
 # Which skin RNA nominations held up in a second dataset?
 
-Data-first ranking yielded more two-stage hits under unequal information.
+Only the data-first method ranked genes on the same assay used for the first test. It yielded more two-stage hits, but unequal access limits the comparison to three conditions.
 
 [Interactive article](https://synthoryai.github.io/skin-gene-ranking/) · [Methods and decisions](METHODS.md) · [Full verification runs](https://github.com/synthoryai/skin-gene-ranking/actions/workflows/verify.yml) · [CSV](docs/estimates.csv) · [JSON](docs/evidence.json)
 
@@ -8,7 +8,7 @@ Data-first ranking yielded more two-stage hits under unequal information.
 
 For each condition, each workflow had ten slots. Data-first ranked 16,239 genes by absolute paired median on the discovery assay used by the first checker. Synthory and Luna each used 24 abstracts per condition with different retrieval methods and prompts. The second check used separate expression datasets.
 
-Across acne, alopecia areata and vitiligo, data-first, Synthory and Luna accepted 30, 18 and six nominations per 30 offered slots. Respectively 29, three and two passed discovery. Then 20, three and two passed both stages. Excluding acne left 10, one and one per 20 slots.
+Across acne, alopecia areata and vitiligo, data-first, Synthory and Luna accepted 30, 18 and six nominations per 30 offered slots. Respectively 29, three and two passed discovery. Then 20, three and two passed both stages. Excluding acne left 10, one and one per 20 slots. The 90 offered slots represent three condition comparisons. Genes can share donors and pathways.
 
 Data-first ranked genes with the assay used for the first check. The literature workflows had different retrieval and prompting. There were three condition comparisons. Genes share donors and biology. Acne donor overlap remains unresolved. A general ranking advantage cannot be estimated here.
 
@@ -18,7 +18,7 @@ Data-first ranked genes with the assay used for the first check. The literature 
 
 The public run reconstructs the assay ranking and both expression checks. It starts from frozen gene mapping, eligibility and literature decisions. Abstract retrieval and model calls are outside the verifier.
 
-The starting inputs are Six GEO matrices, frozen assay mapping, pairs and literature nominations. [Manifest](inputs.json) · [Reference answers](expected.json) · [Study implementation](study.py)
+Inputs include six GEO matrices, frozen assay mapping, pairs and literature nominations. [Manifest](inputs.json) · [Reference answers](expected.json) · [Study implementation](study.py)
 
 Use 64-bit CPython 3.13.5. The example below uses Windows PowerShell.
 
@@ -50,7 +50,7 @@ Run `python -m unittest -v` for offline regression tests and `python build_page.
 
 ## Interpretation
 
-Counting agreement with the validation rule alone produced 21, five and two. In alopecia areata this includes LYG2 for data-first and ICAM1 and MX1 for Synthory. The original stage summary counts first failures. Among accepted nominations, zero, four and two were unavailable under the frozen mapping and measurement rules even though no first failure was coded that way.
+Counting agreement with the validation rule alone produced 21, five and two. In alopecia areata this includes LYG2 for data-first and ICAM1 and MX1 for Synthory. The original stage summary counts first failures. Among accepted nominations, validation measurements were unavailable under the frozen mapping and measurement rules for zero data-first, four Synthory and two Luna candidates. No slot first failed because of a missing validation measurement.
 
 Equalize access to discovery data and compare ranking methods on more independent conditions. Retain a separate literature-only use case.
 

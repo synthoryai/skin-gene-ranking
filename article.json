@@ -1,0 +1,147 @@
+{
+  "repo": "skin-gene-ranking",
+  "title": "Which skin RNA nominations held up in a second dataset?",
+  "units": "90 offered slots · three conditions · six datasets",
+  "level": "Processed-data benchmark reproduction",
+  "source": "Six GEO matrices, frozen assay mapping, pairs and literature nominations",
+  "scope": "The public run reconstructs the assay ranking and both expression checks. It starts from frozen gene mapping, eligibility and literature decisions. Abstract retrieval and model calls are outside the verifier.",
+  "next": "Equalize access to discovery data and compare ranking methods on more independent conditions. Retain a separate literature-only use case.",
+  "field": "Dermatology · Research prioritization",
+  "lead": "Data-first ranking yielded more two-stage hits under unequal information.",
+  "question": "How many gene directions can each workflow identify for follow-up at a fixed nomination budget?",
+  "method": "For each condition, each workflow had ten slots. Data-first ranked 16,239 genes by absolute paired median on the discovery assay used by the first checker. Synthory and Luna each used 24 abstracts per condition with different retrieval methods and prompts. The second check used separate expression datasets.",
+  "results": "Across acne, alopecia areata and vitiligo, data-first, Synthory and Luna accepted 30, 18 and six nominations per 30 offered slots. Respectively 29, three and two passed discovery. Then 20, three and two passed both stages. Excluding acne left 10, one and one per 20 slots.",
+  "limit": "Data-first ranked genes with the assay used for the first check. The literature workflows had different retrieval and prompting. There were three condition comparisons. Genes share donors and biology. Acne donor overlap remains unresolved. A general ranking advantage cannot be estimated here.",
+  "checks": "Counting agreement with the validation rule alone produced 21, five and two. This includes LYG2 for data-first and ICAM1 and MX1 for Synthory. The stage summary counts first failures. Among accepted nominations, zero, four and two lacked validation measurements even though no first failure was coded that way.",
+  "refs": [
+    [
+      "GSE53795 · Acne · discovery",
+      "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE53795"
+    ],
+    [
+      "GSE108110 · Acne · validation",
+      "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE108110"
+    ],
+    [
+      "Acne lesions and adjacent skin · discovery study",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC4143215/"
+    ],
+    [
+      "Early acne papules · validation study",
+      "https://doi.org/10.1111/bjd.16680"
+    ],
+    [
+      "GSE68801 · Alopecia areata · discovery",
+      "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE68801"
+    ],
+    [
+      "GSE148346 · Alopecia areata · validation",
+      "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE148346"
+    ],
+    [
+      "Alopecia areata registry · clinical subtypes",
+      "https://doi.org/10.1016/j.ebiom.2016.03.036"
+    ],
+    [
+      "Alopecia areata trial · baseline biopsies",
+      "https://doi.org/10.1016/j.jaci.2021.10.036"
+    ],
+    [
+      "GSE65127 · Vitiligo · discovery",
+      "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE65127"
+    ],
+    [
+      "GSE311770 · Vitiligo · validation",
+      "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE311770"
+    ],
+    [
+      "Vitiligo skin · discovery study and melanocyte markers",
+      "https://doi.org/10.1038/jid.2015.335"
+    ],
+    [
+      "Vitiligo biopsies · validation study",
+      "https://doi.org/10.3389/fimmu.2026.1829996"
+    ],
+    [
+      "HGNC · gene nomenclature and identifiers",
+      "https://www.genenames.org/"
+    ],
+    [
+      "GPL570 · probe annotation",
+      "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GPL570"
+    ]
+  ],
+  "figures": [
+    {
+      "tab": "Both stages",
+      "title": "Directions confirmed at both stages",
+      "caption": "Primary comparison per 30 offered slots. Data-first selection used the discovery assay. Three conditions supply the comparison blocks.",
+      "axis": "Slots",
+      "digits": 0,
+      "rows": [
+        [
+          "Data-first",
+          "total/data_first/both"
+        ],
+        [
+          "Synthory",
+          "total/synthory/both"
+        ],
+        [
+          "Luna",
+          "total/plain/both"
+        ]
+      ],
+      "threshold": 30,
+      "threshold_label": "Total offered"
+    },
+    {
+      "tab": "Accepted",
+      "title": "Nominations accepted for testing",
+      "caption": "Empty and rejected slots stay in the denominator. Each workflow had ten slots per condition.",
+      "axis": "Slots",
+      "digits": 0,
+      "rows": [
+        [
+          "Data-first",
+          "total/data_first/accepted"
+        ],
+        [
+          "Synthory",
+          "total/synthory/accepted"
+        ],
+        [
+          "Luna",
+          "total/plain/accepted"
+        ]
+      ],
+      "threshold": 30,
+      "threshold_label": "Total offered"
+    },
+    {
+      "tab": "Validation alone",
+      "title": "Agreement at validation alone",
+      "caption": "Exploratory count that ignores discovery. The validation rule still uses the original direction.",
+      "axis": "Slots",
+      "digits": 0,
+      "rows": [
+        [
+          "Data-first",
+          "total/data_first/validation_alone"
+        ],
+        [
+          "Synthory",
+          "total/synthory/validation_alone"
+        ],
+        [
+          "Luna",
+          "total/plain/validation_alone"
+        ]
+      ],
+      "threshold": 30,
+      "threshold_label": "Total offered"
+    }
+  ],
+  "absolute": 0,
+  "relative": 0
+}

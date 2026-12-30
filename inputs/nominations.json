@@ -1,0 +1,482 @@
+[
+  {
+    "decision": "acne",
+    "arm": "synthory",
+    "slot": "1",
+    "status": "nominated",
+    "gene": "CXCL8",
+    "original_direction": "higher"
+  },
+  {
+    "decision": "acne",
+    "arm": "synthory",
+    "slot": "2",
+    "status": "nominated",
+    "gene": "DEFB4A",
+    "original_direction": "higher"
+  },
+  {
+    "decision": "acne",
+    "arm": "synthory",
+    "slot": "3",
+    "status": "nominated",
+    "gene": "ICAM1",
+    "original_direction": "higher"
+  },
+  {
+    "decision": "acne",
+    "arm": "synthory",
+    "slot": "4",
+    "status": "rejected",
+    "gene": "HLA-DRA",
+    "original_direction": "higher"
+  },
+  {
+    "decision": "acne",
+    "arm": "synthory",
+    "slot": "5",
+    "status": "nominated",
+    "gene": "DSG1",
+    "original_direction": "lower"
+  },
+  {
+    "decision": "acne",
+    "arm": "synthory",
+    "slot": "6",
+    "status": "empty",
+    "gene": "",
+    "original_direction": ""
+  },
+  {
+    "decision": "acne",
+    "arm": "synthory",
+    "slot": "7",
+    "status": "empty",
+    "gene": "",
+    "original_direction": ""
+  },
+  {
+    "decision": "acne",
+    "arm": "synthory",
+    "slot": "8",
+    "status": "empty",
+    "gene": "",
+    "original_direction": ""
+  },
+  {
+    "decision": "acne",
+    "arm": "synthory",
+    "slot": "9",
+    "status": "empty",
+    "gene": "",
+    "original_direction": ""
+  },
+  {
+    "decision": "acne",
+    "arm": "synthory",
+    "slot": "10",
+    "status": "empty",
+    "gene": "",
+    "original_direction": ""
+  },
+  {
+    "decision": "acne",
+    "arm": "plain",
+    "slot": "1",
+    "status": "nominated",
+    "gene": "CXCL8",
+    "original_direction": "higher"
+  },
+  {
+    "decision": "acne",
+    "arm": "plain",
+    "slot": "2",
+    "status": "empty",
+    "gene": "",
+    "original_direction": ""
+  },
+  {
+    "decision": "acne",
+    "arm": "plain",
+    "slot": "3",
+    "status": "empty",
+    "gene": "",
+    "original_direction": ""
+  },
+  {
+    "decision": "acne",
+    "arm": "plain",
+    "slot": "4",
+    "status": "empty",
+    "gene": "",
+    "original_direction": ""
+  },
+  {
+    "decision": "acne",
+    "arm": "plain",
+    "slot": "5",
+    "status": "empty",
+    "gene": "",
+    "original_direction": ""
+  },
+  {
+    "decision": "acne",
+    "arm": "plain",
+    "slot": "6",
+    "status": "empty",
+    "gene": "",
+    "original_direction": ""
+  },
+  {
+    "decision": "acne",
+    "arm": "plain",
+    "slot": "7",
+    "status": "empty",
+    "gene": "",
+    "original_direction": ""
+  },
+  {
+    "decision": "acne",
+    "arm": "plain",
+    "slot": "8",
+    "status": "empty",
+    "gene": "",
+    "original_direction": ""
+  },
+  {
+    "decision": "acne",
+    "arm": "plain",
+    "slot": "9",
+    "status": "empty",
+    "gene": "",
+    "original_direction": ""
+  },
+  {
+    "decision": "acne",
+    "arm": "plain",
+    "slot": "10",
+    "status": "empty",
+    "gene": "",
+    "original_direction": ""
+  },
+  {
+    "decision": "alopecia",
+    "arm": "synthory",
+    "slot": "1",
+    "status": "nominated",
+    "gene": "IFNG",
+    "original_direction": "higher"
+  },
+  {
+    "decision": "alopecia",
+    "arm": "synthory",
+    "slot": "2",
+    "status": "nominated",
+    "gene": "ICAM1",
+    "original_direction": "higher"
+  },
+  {
+    "decision": "alopecia",
+    "arm": "synthory",
+    "slot": "3",
+    "status": "nominated",
+    "gene": "IL1B",
+    "original_direction": "higher"
+  },
+  {
+    "decision": "alopecia",
+    "arm": "synthory",
+    "slot": "4",
+    "status": "nominated",
+    "gene": "MX1",
+    "original_direction": "higher"
+  },
+  {
+    "decision": "alopecia",
+    "arm": "synthory",
+    "slot": "5",
+    "status": "nominated",
+    "gene": "IL2",
+    "original_direction": "higher"
+  },
+  {
+    "decision": "alopecia",
+    "arm": "synthory",
+    "slot": "6",
+    "status": "nominated",
+    "gene": "GZMB",
+    "original_direction": "higher"
+  },
+  {
+    "decision": "alopecia",
+    "arm": "synthory",
+    "slot": "7",
+    "status": "nominated",
+    "gene": "IL2RA",
+    "original_direction": "higher"
+  },
+  {
+    "decision": "alopecia",
+    "arm": "synthory",
+    "slot": "8",
+    "status": "nominated",
+    "gene": "FAS",
+    "original_direction": "higher"
+  },
+  {
+    "decision": "alopecia",
+    "arm": "synthory",
+    "slot": "9",
+    "status": "rejected",
+    "gene": "HLA-DRA",
+    "original_direction": "higher"
+  },
+  {
+    "decision": "alopecia",
+    "arm": "synthory",
+    "slot": "10",
+    "status": "empty",
+    "gene": "",
+    "original_direction": ""
+  },
+  {
+    "decision": "alopecia",
+    "arm": "plain",
+    "slot": "1",
+    "status": "nominated",
+    "gene": "IFNG",
+    "original_direction": "higher"
+  },
+  {
+    "decision": "alopecia",
+    "arm": "plain",
+    "slot": "2",
+    "status": "nominated",
+    "gene": "IL1B",
+    "original_direction": "higher"
+  },
+  {
+    "decision": "alopecia",
+    "arm": "plain",
+    "slot": "3",
+    "status": "nominated",
+    "gene": "IL2",
+    "original_direction": "higher"
+  },
+  {
+    "decision": "alopecia",
+    "arm": "plain",
+    "slot": "4",
+    "status": "empty",
+    "gene": "",
+    "original_direction": ""
+  },
+  {
+    "decision": "alopecia",
+    "arm": "plain",
+    "slot": "5",
+    "status": "empty",
+    "gene": "",
+    "original_direction": ""
+  },
+  {
+    "decision": "alopecia",
+    "arm": "plain",
+    "slot": "6",
+    "status": "empty",
+    "gene": "",
+    "original_direction": ""
+  },
+  {
+    "decision": "alopecia",
+    "arm": "plain",
+    "slot": "7",
+    "status": "empty",
+    "gene": "",
+    "original_direction": ""
+  },
+  {
+    "decision": "alopecia",
+    "arm": "plain",
+    "slot": "8",
+    "status": "empty",
+    "gene": "",
+    "original_direction": ""
+  },
+  {
+    "decision": "alopecia",
+    "arm": "plain",
+    "slot": "9",
+    "status": "empty",
+    "gene": "",
+    "original_direction": ""
+  },
+  {
+    "decision": "alopecia",
+    "arm": "plain",
+    "slot": "10",
+    "status": "empty",
+    "gene": "",
+    "original_direction": ""
+  },
+  {
+    "decision": "vitiligo",
+    "arm": "synthory",
+    "slot": "1",
+    "status": "nominated",
+    "gene": "CXCL10",
+    "original_direction": "higher"
+  },
+  {
+    "decision": "vitiligo",
+    "arm": "synthory",
+    "slot": "2",
+    "status": "nominated",
+    "gene": "CCL22",
+    "original_direction": "lower"
+  },
+  {
+    "decision": "vitiligo",
+    "arm": "synthory",
+    "slot": "3",
+    "status": "nominated",
+    "gene": "TNF",
+    "original_direction": "higher"
+  },
+  {
+    "decision": "vitiligo",
+    "arm": "synthory",
+    "slot": "4",
+    "status": "nominated",
+    "gene": "TNC",
+    "original_direction": "higher"
+  },
+  {
+    "decision": "vitiligo",
+    "arm": "synthory",
+    "slot": "5",
+    "status": "rejected",
+    "gene": "HSPA1A",
+    "original_direction": "higher"
+  },
+  {
+    "decision": "vitiligo",
+    "arm": "synthory",
+    "slot": "6",
+    "status": "nominated",
+    "gene": "CD46",
+    "original_direction": "lower"
+  },
+  {
+    "decision": "vitiligo",
+    "arm": "synthory",
+    "slot": "7",
+    "status": "nominated",
+    "gene": "CD55",
+    "original_direction": "lower"
+  },
+  {
+    "decision": "vitiligo",
+    "arm": "synthory",
+    "slot": "8",
+    "status": "empty",
+    "gene": "",
+    "original_direction": ""
+  },
+  {
+    "decision": "vitiligo",
+    "arm": "synthory",
+    "slot": "9",
+    "status": "empty",
+    "gene": "",
+    "original_direction": ""
+  },
+  {
+    "decision": "vitiligo",
+    "arm": "synthory",
+    "slot": "10",
+    "status": "empty",
+    "gene": "",
+    "original_direction": ""
+  },
+  {
+    "decision": "vitiligo",
+    "arm": "plain",
+    "slot": "1",
+    "status": "nominated",
+    "gene": "CXCL10",
+    "original_direction": "higher"
+  },
+  {
+    "decision": "vitiligo",
+    "arm": "plain",
+    "slot": "2",
+    "status": "nominated",
+    "gene": "PMEL",
+    "original_direction": "lower"
+  },
+  {
+    "decision": "vitiligo",
+    "arm": "plain",
+    "slot": "3",
+    "status": "empty",
+    "gene": "",
+    "original_direction": ""
+  },
+  {
+    "decision": "vitiligo",
+    "arm": "plain",
+    "slot": "4",
+    "status": "empty",
+    "gene": "",
+    "original_direction": ""
+  },
+  {
+    "decision": "vitiligo",
+    "arm": "plain",
+    "slot": "5",
+    "status": "empty",
+    "gene": "",
+    "original_direction": ""
+  },
+  {
+    "decision": "vitiligo",
+    "arm": "plain",
+    "slot": "6",
+    "status": "empty",
+    "gene": "",
+    "original_direction": ""
+  },
+  {
+    "decision": "vitiligo",
+    "arm": "plain",
+    "slot": "7",
+    "status": "empty",
+    "gene": "",
+    "original_direction": ""
+  },
+  {
+    "decision": "vitiligo",
+    "arm": "plain",
+    "slot": "8",
+    "status": "empty",
+    "gene": "",
+    "original_direction": ""
+  },
+  {
+    "decision": "vitiligo",
+    "arm": "plain",
+    "slot": "9",
+    "status": "empty",
+    "gene": "",
+    "original_direction": ""
+  },
+  {
+    "decision": "vitiligo",
+    "arm": "plain",
+    "slot": "10",
+    "status": "empty",
+    "gene": "",
+    "original_direction": ""
+  }
+]

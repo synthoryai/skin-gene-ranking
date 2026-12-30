@@ -1,0 +1,716 @@
+[
+  {
+    "decision": "acne",
+    "role": "checker",
+    "accession": "GSE53795",
+    "lesional": "GSM1300911",
+    "nonlesional": "GSM1300912"
+  },
+  {
+    "decision": "acne",
+    "role": "checker",
+    "accession": "GSE53795",
+    "lesional": "GSM1300929",
+    "nonlesional": "GSM1300930"
+  },
+  {
+    "decision": "acne",
+    "role": "checker",
+    "accession": "GSE53795",
+    "lesional": "GSM1300931",
+    "nonlesional": "GSM1300932"
+  },
+  {
+    "decision": "acne",
+    "role": "checker",
+    "accession": "GSE53795",
+    "lesional": "GSM1300933",
+    "nonlesional": "GSM1300934"
+  },
+  {
+    "decision": "acne",
+    "role": "checker",
+    "accession": "GSE53795",
+    "lesional": "GSM1300913",
+    "nonlesional": "GSM1300914"
+  },
+  {
+    "decision": "acne",
+    "role": "checker",
+    "accession": "GSE53795",
+    "lesional": "GSM1300915",
+    "nonlesional": "GSM1300916"
+  },
+  {
+    "decision": "acne",
+    "role": "checker",
+    "accession": "GSE53795",
+    "lesional": "GSM1300917",
+    "nonlesional": "GSM1300918"
+  },
+  {
+    "decision": "acne",
+    "role": "checker",
+    "accession": "GSE53795",
+    "lesional": "GSM1300919",
+    "nonlesional": "GSM1300920"
+  },
+  {
+    "decision": "acne",
+    "role": "checker",
+    "accession": "GSE53795",
+    "lesional": "GSM1300921",
+    "nonlesional": "GSM1300922"
+  },
+  {
+    "decision": "acne",
+    "role": "checker",
+    "accession": "GSE53795",
+    "lesional": "GSM1300923",
+    "nonlesional": "GSM1300924"
+  },
+  {
+    "decision": "acne",
+    "role": "checker",
+    "accession": "GSE53795",
+    "lesional": "GSM1300925",
+    "nonlesional": "GSM1300926"
+  },
+  {
+    "decision": "acne",
+    "role": "checker",
+    "accession": "GSE53795",
+    "lesional": "GSM1300927",
+    "nonlesional": "GSM1300928"
+  },
+  {
+    "decision": "acne",
+    "role": "holdout",
+    "accession": "GSE108110",
+    "lesional": "GSM2889961",
+    "nonlesional": "GSM2889979"
+  },
+  {
+    "decision": "acne",
+    "role": "holdout",
+    "accession": "GSE108110",
+    "lesional": "GSM2889960",
+    "nonlesional": "GSM2889978"
+  },
+  {
+    "decision": "acne",
+    "role": "holdout",
+    "accession": "GSE108110",
+    "lesional": "GSM2889962",
+    "nonlesional": "GSM2889980"
+  },
+  {
+    "decision": "acne",
+    "role": "holdout",
+    "accession": "GSE108110",
+    "lesional": "GSM2889963",
+    "nonlesional": "GSM2889981"
+  },
+  {
+    "decision": "acne",
+    "role": "holdout",
+    "accession": "GSE108110",
+    "lesional": "GSM2889964",
+    "nonlesional": "GSM2889982"
+  },
+  {
+    "decision": "acne",
+    "role": "holdout",
+    "accession": "GSE108110",
+    "lesional": "GSM2889965",
+    "nonlesional": "GSM2889983"
+  },
+  {
+    "decision": "acne",
+    "role": "holdout",
+    "accession": "GSE108110",
+    "lesional": "GSM2889966",
+    "nonlesional": "GSM2889984"
+  },
+  {
+    "decision": "acne",
+    "role": "holdout",
+    "accession": "GSE108110",
+    "lesional": "GSM2889967",
+    "nonlesional": "GSM2889985"
+  },
+  {
+    "decision": "acne",
+    "role": "holdout",
+    "accession": "GSE108110",
+    "lesional": "GSM2889968",
+    "nonlesional": "GSM2889986"
+  },
+  {
+    "decision": "acne",
+    "role": "holdout",
+    "accession": "GSE108110",
+    "lesional": "GSM2889987",
+    "nonlesional": "GSM2890005"
+  },
+  {
+    "decision": "acne",
+    "role": "holdout",
+    "accession": "GSE108110",
+    "lesional": "GSM2889988",
+    "nonlesional": "GSM2890006"
+  },
+  {
+    "decision": "acne",
+    "role": "holdout",
+    "accession": "GSE108110",
+    "lesional": "GSM2889989",
+    "nonlesional": "GSM2890007"
+  },
+  {
+    "decision": "acne",
+    "role": "holdout",
+    "accession": "GSE108110",
+    "lesional": "GSM2889990",
+    "nonlesional": "GSM2890008"
+  },
+  {
+    "decision": "acne",
+    "role": "holdout",
+    "accession": "GSE108110",
+    "lesional": "GSM2889991",
+    "nonlesional": "GSM2890009"
+  },
+  {
+    "decision": "acne",
+    "role": "holdout",
+    "accession": "GSE108110",
+    "lesional": "GSM2889992",
+    "nonlesional": "GSM2890010"
+  },
+  {
+    "decision": "acne",
+    "role": "holdout",
+    "accession": "GSE108110",
+    "lesional": "GSM2889993",
+    "nonlesional": "GSM2890011"
+  },
+  {
+    "decision": "acne",
+    "role": "holdout",
+    "accession": "GSE108110",
+    "lesional": "GSM2889994",
+    "nonlesional": "GSM2890012"
+  },
+  {
+    "decision": "acne",
+    "role": "holdout",
+    "accession": "GSE108110",
+    "lesional": "GSM2889995",
+    "nonlesional": "GSM2890013"
+  },
+  {
+    "decision": "alopecia",
+    "role": "checker",
+    "accession": "GSE68801",
+    "lesional": "GSM1682008",
+    "nonlesional": "GSM1682011"
+  },
+  {
+    "decision": "alopecia",
+    "role": "checker",
+    "accession": "GSE68801",
+    "lesional": "GSM1682020",
+    "nonlesional": "GSM1682023"
+  },
+  {
+    "decision": "alopecia",
+    "role": "checker",
+    "accession": "GSE68801",
+    "lesional": "GSM1682033",
+    "nonlesional": "GSM1682037"
+  },
+  {
+    "decision": "alopecia",
+    "role": "checker",
+    "accession": "GSE68801",
+    "lesional": "GSM1682034",
+    "nonlesional": "GSM1682038"
+  },
+  {
+    "decision": "alopecia",
+    "role": "checker",
+    "accession": "GSE68801",
+    "lesional": "GSM1682048",
+    "nonlesional": "GSM1682052"
+  },
+  {
+    "decision": "alopecia",
+    "role": "checker",
+    "accession": "GSE68801",
+    "lesional": "GSM1681981",
+    "nonlesional": "GSM1681984"
+  },
+  {
+    "decision": "alopecia",
+    "role": "checker",
+    "accession": "GSE68801",
+    "lesional": "GSM1681982",
+    "nonlesional": "GSM1681985"
+  },
+  {
+    "decision": "alopecia",
+    "role": "checker",
+    "accession": "GSE68801",
+    "lesional": "GSM1681983",
+    "nonlesional": "GSM1681986"
+  },
+  {
+    "decision": "alopecia",
+    "role": "checker",
+    "accession": "GSE68801",
+    "lesional": "GSM1681993",
+    "nonlesional": "GSM1681996"
+  },
+  {
+    "decision": "alopecia",
+    "role": "checker",
+    "accession": "GSE68801",
+    "lesional": "GSM1681994",
+    "nonlesional": "GSM1681997"
+  },
+  {
+    "decision": "alopecia",
+    "role": "checker",
+    "accession": "GSE68801",
+    "lesional": "GSM1681995",
+    "nonlesional": "GSM1681998"
+  },
+  {
+    "decision": "alopecia",
+    "role": "checker",
+    "accession": "GSE68801",
+    "lesional": "GSM1682009",
+    "nonlesional": "GSM1682012"
+  },
+  {
+    "decision": "alopecia",
+    "role": "checker",
+    "accession": "GSE68801",
+    "lesional": "GSM1682010",
+    "nonlesional": "GSM1682013"
+  },
+  {
+    "decision": "alopecia",
+    "role": "checker",
+    "accession": "GSE68801",
+    "lesional": "GSM1682050",
+    "nonlesional": "GSM1682053"
+  },
+  {
+    "decision": "alopecia",
+    "role": "checker",
+    "accession": "GSE68801",
+    "lesional": "GSM1682099",
+    "nonlesional": "GSM1682100"
+  },
+  {
+    "decision": "alopecia",
+    "role": "checker",
+    "accession": "GSE68801",
+    "lesional": "GSM1682062",
+    "nonlesional": "GSM1682065"
+  },
+  {
+    "decision": "alopecia",
+    "role": "checker",
+    "accession": "GSE68801",
+    "lesional": "GSM1682035",
+    "nonlesional": "GSM1682039"
+  },
+  {
+    "decision": "alopecia",
+    "role": "checker",
+    "accession": "GSE68801",
+    "lesional": "GSM1682036",
+    "nonlesional": "GSM1682040"
+  },
+  {
+    "decision": "alopecia",
+    "role": "checker",
+    "accession": "GSE68801",
+    "lesional": "GSM1682081",
+    "nonlesional": "GSM1682085"
+  },
+  {
+    "decision": "alopecia",
+    "role": "checker",
+    "accession": "GSE68801",
+    "lesional": "GSM1682063",
+    "nonlesional": "GSM1682066"
+  },
+  {
+    "decision": "alopecia",
+    "role": "checker",
+    "accession": "GSE68801",
+    "lesional": "GSM1682051",
+    "nonlesional": "GSM1682054"
+  },
+  {
+    "decision": "alopecia",
+    "role": "checker",
+    "accession": "GSE68801",
+    "lesional": "GSM1682082",
+    "nonlesional": "GSM1682086"
+  },
+  {
+    "decision": "alopecia",
+    "role": "checker",
+    "accession": "GSE68801",
+    "lesional": "GSM1682083",
+    "nonlesional": "GSM1682087"
+  },
+  {
+    "decision": "alopecia",
+    "role": "checker",
+    "accession": "GSE68801",
+    "lesional": "GSM1682084",
+    "nonlesional": "GSM1682088"
+  },
+  {
+    "decision": "alopecia",
+    "role": "checker",
+    "accession": "GSE68801",
+    "lesional": "GSM1682022",
+    "nonlesional": "GSM1682024"
+  },
+  {
+    "decision": "alopecia",
+    "role": "holdout",
+    "accession": "GSE148346",
+    "lesional": "GSM4462085",
+    "nonlesional": "GSM4462087"
+  },
+  {
+    "decision": "alopecia",
+    "role": "holdout",
+    "accession": "GSE148346",
+    "lesional": "GSM4462094",
+    "nonlesional": "GSM4462097"
+  },
+  {
+    "decision": "alopecia",
+    "role": "holdout",
+    "accession": "GSE148346",
+    "lesional": "GSM4462103",
+    "nonlesional": "GSM4462104"
+  },
+  {
+    "decision": "alopecia",
+    "role": "holdout",
+    "accession": "GSE148346",
+    "lesional": "GSM4462124",
+    "nonlesional": "GSM4462125"
+  },
+  {
+    "decision": "alopecia",
+    "role": "holdout",
+    "accession": "GSE148346",
+    "lesional": "GSM4462139",
+    "nonlesional": "GSM4462140"
+  },
+  {
+    "decision": "alopecia",
+    "role": "holdout",
+    "accession": "GSE148346",
+    "lesional": "GSM4462165",
+    "nonlesional": "GSM4462164"
+  },
+  {
+    "decision": "alopecia",
+    "role": "holdout",
+    "accession": "GSE148346",
+    "lesional": "GSM4462166",
+    "nonlesional": "GSM4462169"
+  },
+  {
+    "decision": "alopecia",
+    "role": "holdout",
+    "accession": "GSE148346",
+    "lesional": "GSM4462174",
+    "nonlesional": "GSM4462175"
+  },
+  {
+    "decision": "alopecia",
+    "role": "holdout",
+    "accession": "GSE148346",
+    "lesional": "GSM4462188",
+    "nonlesional": "GSM4462189"
+  },
+  {
+    "decision": "alopecia",
+    "role": "holdout",
+    "accession": "GSE148346",
+    "lesional": "GSM4462192",
+    "nonlesional": "GSM4462191"
+  },
+  {
+    "decision": "alopecia",
+    "role": "holdout",
+    "accession": "GSE148346",
+    "lesional": "GSM4462194",
+    "nonlesional": "GSM4462193"
+  },
+  {
+    "decision": "alopecia",
+    "role": "holdout",
+    "accession": "GSE148346",
+    "lesional": "GSM4462195",
+    "nonlesional": "GSM4462197"
+  },
+  {
+    "decision": "alopecia",
+    "role": "holdout",
+    "accession": "GSE148346",
+    "lesional": "GSM4462199",
+    "nonlesional": "GSM4462200"
+  },
+  {
+    "decision": "alopecia",
+    "role": "holdout",
+    "accession": "GSE148346",
+    "lesional": "GSM4462206",
+    "nonlesional": "GSM4462204"
+  },
+  {
+    "decision": "alopecia",
+    "role": "holdout",
+    "accession": "GSE148346",
+    "lesional": "GSM4462208",
+    "nonlesional": "GSM4462207"
+  },
+  {
+    "decision": "vitiligo",
+    "role": "checker",
+    "accession": "GSE65127",
+    "lesional": "GSM1587719",
+    "nonlesional": "GSM1587729"
+  },
+  {
+    "decision": "vitiligo",
+    "role": "checker",
+    "accession": "GSE65127",
+    "lesional": "GSM1587720",
+    "nonlesional": "GSM1587730"
+  },
+  {
+    "decision": "vitiligo",
+    "role": "checker",
+    "accession": "GSE65127",
+    "lesional": "GSM1587721",
+    "nonlesional": "GSM1587731"
+  },
+  {
+    "decision": "vitiligo",
+    "role": "checker",
+    "accession": "GSE65127",
+    "lesional": "GSM1587722",
+    "nonlesional": "GSM1587732"
+  },
+  {
+    "decision": "vitiligo",
+    "role": "checker",
+    "accession": "GSE65127",
+    "lesional": "GSM1587723",
+    "nonlesional": "GSM1587733"
+  },
+  {
+    "decision": "vitiligo",
+    "role": "checker",
+    "accession": "GSE65127",
+    "lesional": "GSM1587724",
+    "nonlesional": "GSM1587734"
+  },
+  {
+    "decision": "vitiligo",
+    "role": "checker",
+    "accession": "GSE65127",
+    "lesional": "GSM1587725",
+    "nonlesional": "GSM1587735"
+  },
+  {
+    "decision": "vitiligo",
+    "role": "checker",
+    "accession": "GSE65127",
+    "lesional": "GSM1587726",
+    "nonlesional": "GSM1587736"
+  },
+  {
+    "decision": "vitiligo",
+    "role": "checker",
+    "accession": "GSE65127",
+    "lesional": "GSM1587727",
+    "nonlesional": "GSM1587737"
+  },
+  {
+    "decision": "vitiligo",
+    "role": "checker",
+    "accession": "GSE65127",
+    "lesional": "GSM1587728",
+    "nonlesional": "GSM1587738"
+  },
+  {
+    "decision": "vitiligo",
+    "role": "holdout",
+    "accession": "GSE311770",
+    "lesional": "GSM9331736",
+    "nonlesional": "GSM9331738"
+  },
+  {
+    "decision": "vitiligo",
+    "role": "holdout",
+    "accession": "GSE311770",
+    "lesional": "GSM9331739",
+    "nonlesional": "GSM9331741"
+  },
+  {
+    "decision": "vitiligo",
+    "role": "holdout",
+    "accession": "GSE311770",
+    "lesional": "GSM9331742",
+    "nonlesional": "GSM9331744"
+  },
+  {
+    "decision": "vitiligo",
+    "role": "holdout",
+    "accession": "GSE311770",
+    "lesional": "GSM9331745",
+    "nonlesional": "GSM9331747"
+  },
+  {
+    "decision": "vitiligo",
+    "role": "holdout",
+    "accession": "GSE311770",
+    "lesional": "GSM9331748",
+    "nonlesional": "GSM9331750"
+  },
+  {
+    "decision": "vitiligo",
+    "role": "holdout",
+    "accession": "GSE311770",
+    "lesional": "GSM9331751",
+    "nonlesional": "GSM9331753"
+  },
+  {
+    "decision": "vitiligo",
+    "role": "holdout",
+    "accession": "GSE311770",
+    "lesional": "GSM9331754",
+    "nonlesional": "GSM9331756"
+  },
+  {
+    "decision": "vitiligo",
+    "role": "holdout",
+    "accession": "GSE311770",
+    "lesional": "GSM9331757",
+    "nonlesional": "GSM9331759"
+  },
+  {
+    "decision": "vitiligo",
+    "role": "holdout",
+    "accession": "GSE311770",
+    "lesional": "GSM9331760",
+    "nonlesional": "GSM9331762"
+  },
+  {
+    "decision": "vitiligo",
+    "role": "holdout",
+    "accession": "GSE311770",
+    "lesional": "GSM9331763",
+    "nonlesional": "GSM9331765"
+  },
+  {
+    "decision": "vitiligo",
+    "role": "holdout",
+    "accession": "GSE311770",
+    "lesional": "GSM9331766",
+    "nonlesional": "GSM9331768"
+  },
+  {
+    "decision": "vitiligo",
+    "role": "holdout",
+    "accession": "GSE311770",
+    "lesional": "GSM9331802",
+    "nonlesional": "GSM9331803"
+  },
+  {
+    "decision": "vitiligo",
+    "role": "holdout",
+    "accession": "GSE311770",
+    "lesional": "GSM9331769",
+    "nonlesional": "GSM9331771"
+  },
+  {
+    "decision": "vitiligo",
+    "role": "holdout",
+    "accession": "GSE311770",
+    "lesional": "GSM9331829",
+    "nonlesional": "GSM9331835"
+  },
+  {
+    "decision": "vitiligo",
+    "role": "holdout",
+    "accession": "GSE311770",
+    "lesional": "GSM9331772",
+    "nonlesional": "GSM9331774"
+  },
+  {
+    "decision": "vitiligo",
+    "role": "holdout",
+    "accession": "GSE311770",
+    "lesional": "GSM9331791",
+    "nonlesional": "GSM9331793"
+  },
+  {
+    "decision": "vitiligo",
+    "role": "holdout",
+    "accession": "GSE311770",
+    "lesional": "GSM9331804",
+    "nonlesional": "GSM9331806"
+  },
+  {
+    "decision": "vitiligo",
+    "role": "holdout",
+    "accession": "GSE311770",
+    "lesional": "GSM9331814",
+    "nonlesional": "GSM9331816"
+  },
+  {
+    "decision": "vitiligo",
+    "role": "holdout",
+    "accession": "GSE311770",
+    "lesional": "GSM9331794",
+    "nonlesional": "GSM9331797"
+  },
+  {
+    "decision": "vitiligo",
+    "role": "holdout",
+    "accession": "GSE311770",
+    "lesional": "GSM9331817",
+    "nonlesional": "GSM9331820"
+  },
+  {
+    "decision": "vitiligo",
+    "role": "holdout",
+    "accession": "GSE311770",
+    "lesional": "GSM9331808",
+    "nonlesional": "GSM9331810"
+  },
+  {
+    "decision": "vitiligo",
+    "role": "holdout",
+    "accession": "GSE311770",
+    "lesional": "GSM9331821",
+    "nonlesional": "GSM9331823"
+  }
+]

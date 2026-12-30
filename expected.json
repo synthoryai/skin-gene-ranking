@@ -1,0 +1,185 @@
+{
+  "acne": {
+    "discovery_pairs": 12,
+    "validation_pairs": 18,
+    "tested_features": 16239,
+    "data_first": {
+      "offered": 10,
+      "attempted": 10,
+      "accepted": 10,
+      "discovery": 10,
+      "both": 10,
+      "validation_alone": 10,
+      "unmeasurable": 0,
+      "corrections": 0,
+      "genes": [
+        "S100A7A",
+        "OLFM4",
+        "CXCL8",
+        "SERPINB4",
+        "SPP1",
+        "MMP1",
+        "CXCL1",
+        "S100A12",
+        "MMP3",
+        "CXCL6"
+      ]
+    },
+    "synthory": {
+      "offered": 10,
+      "attempted": 5,
+      "accepted": 4,
+      "discovery": 2,
+      "both": 2,
+      "validation_alone": 2,
+      "unmeasurable": 1,
+      "corrections": 0,
+      "genes": [
+        "CXCL8",
+        "ICAM1"
+      ]
+    },
+    "plain": {
+      "offered": 10,
+      "attempted": 1,
+      "accepted": 1,
+      "discovery": 1,
+      "both": 1,
+      "validation_alone": 1,
+      "unmeasurable": 0,
+      "corrections": 0,
+      "genes": [
+        "CXCL8"
+      ]
+    }
+  },
+  "alopecia": {
+    "discovery_pairs": 25,
+    "validation_pairs": 15,
+    "tested_features": 16239,
+    "data_first": {
+      "offered": 10,
+      "attempted": 10,
+      "accepted": 10,
+      "discovery": 9,
+      "both": 2,
+      "validation_alone": 3,
+      "unmeasurable": 0,
+      "corrections": 0,
+      "genes": [
+        "KRT81",
+        "KRT83"
+      ]
+    },
+    "synthory": {
+      "offered": 10,
+      "attempted": 9,
+      "accepted": 8,
+      "discovery": 1,
+      "both": 1,
+      "validation_alone": 3,
+      "unmeasurable": 3,
+      "corrections": 0,
+      "genes": [
+        "GZMB"
+      ]
+    },
+    "plain": {
+      "offered": 10,
+      "attempted": 3,
+      "accepted": 3,
+      "discovery": 0,
+      "both": 0,
+      "validation_alone": 0,
+      "unmeasurable": 2,
+      "corrections": 0,
+      "genes": []
+    }
+  },
+  "vitiligo": {
+    "discovery_pairs": 10,
+    "validation_pairs": 22,
+    "tested_features": 16239,
+    "data_first": {
+      "offered": 10,
+      "attempted": 10,
+      "accepted": 10,
+      "discovery": 10,
+      "both": 8,
+      "validation_alone": 8,
+      "unmeasurable": 0,
+      "corrections": 0,
+      "genes": [
+        "MLANA",
+        "DCT",
+        "TYR",
+        "TYRP1",
+        "PMEL",
+        "PCSK2",
+        "TRPM1",
+        "GPR143"
+      ]
+    },
+    "synthory": {
+      "offered": 10,
+      "attempted": 7,
+      "accepted": 6,
+      "discovery": 0,
+      "both": 0,
+      "validation_alone": 0,
+      "unmeasurable": 0,
+      "corrections": 0,
+      "genes": []
+    },
+    "plain": {
+      "offered": 10,
+      "attempted": 2,
+      "accepted": 2,
+      "discovery": 1,
+      "both": 1,
+      "validation_alone": 1,
+      "unmeasurable": 0,
+      "corrections": 0,
+      "genes": [
+        "PMEL"
+      ]
+    }
+  },
+  "total": {
+    "data_first": {
+      "offered": 30,
+      "attempted": 30,
+      "accepted": 30,
+      "discovery": 29,
+      "both": 20,
+      "validation_alone": 21,
+      "unmeasurable": 0,
+      "corrections": 0
+    },
+    "synthory": {
+      "offered": 30,
+      "attempted": 21,
+      "accepted": 18,
+      "discovery": 3,
+      "both": 3,
+      "validation_alone": 5,
+      "unmeasurable": 4,
+      "corrections": 0
+    },
+    "plain": {
+      "offered": 30,
+      "attempted": 6,
+      "accepted": 6,
+      "discovery": 2,
+      "both": 2,
+      "validation_alone": 2,
+      "unmeasurable": 2,
+      "corrections": 0
+    }
+  },
+  "excluding_acne": {
+    "data_first": 10,
+    "synthory": 1,
+    "plain": 1
+  }
+}

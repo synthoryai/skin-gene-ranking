@@ -1,0 +1,48 @@
+{
+  "GSE53795_series_matrix.txt.gz": {
+    "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE53nnn/GSE53795/matrix/GSE53795_series_matrix.txt.gz",
+    "bytes": 6656407,
+    "sha256": "5f467dad612d0b5e7e4484fcbcaf7ef355c1d80f8e28a887d03d527528e1f062"
+  },
+  "GSE68801_series_matrix.txt.gz": {
+    "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE68nnn/GSE68801/matrix/GSE68801_series_matrix.txt.gz",
+    "bytes": 36603547,
+    "sha256": "b3a00b015247cab4fb977b0aede51cb5c2dd8cf15eca2be37ad4f804b236cb1d"
+  },
+  "GSE65127_series_matrix.txt.gz": {
+    "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE65nnn/GSE65127/matrix/GSE65127_series_matrix.txt.gz",
+    "bytes": 6275835,
+    "sha256": "a8dbf01f76df386304b2d584342adf6e906fefeeda772622017f8a2854a1068b"
+  },
+  "GSE108110_series_matrix.txt.gz": {
+    "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE108nnn/GSE108110/matrix/GSE108110_series_matrix.txt.gz",
+    "bytes": 4839360,
+    "sha256": "d33c3c5c76b030043a60f3be44570cd526121c57583af67f02ebb401138fc3e5"
+  },
+  "GSE148346_series_matrix.txt.gz": {
+    "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE148nnn/GSE148346/matrix/GSE148346_series_matrix.txt.gz",
+    "bytes": 15650114,
+    "sha256": "5ce3a25d5b014f3acfe8623441c090e06fe332dcd41e4c81aed372015a2cbd0b"
+  },
+  "GSE311770_all_samples_rsem_gene_counts.tsv.gz": {
+    "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE311nnn/GSE311770/suppl/GSE311770_all_samples_rsem_gene_counts.tsv.gz",
+    "bytes": 3273076,
+    "sha256": "d3dfe0594c68c1ce8d35d8fd8d235b036efe27de973d1b9d74d0ad05232636e1"
+  },
+  "library.json": {
+    "bytes": 4590,
+    "sha256": "31609dcabf76a453a643294410e0390eaf8081c4129de491d7a5409719453555"
+  },
+  "mapping.tsv": {
+    "bytes": 529854,
+    "sha256": "ef834d59b131b8c85bff0fdeeadd55787056548eecb5c2db48da274c479988c1"
+  },
+  "nominations.json": {
+    "bytes": 8923,
+    "sha256": "7252e14cc22ef7c3791983cdc2fef214c294e0f316c967e617815b1f7aa4fa68"
+  },
+  "pairs.json": {
+    "bytes": 15340,
+    "sha256": "782d25fe70a59ded531a6b3bcce491ac6df537e7007f34383ddb7a25fa738249"
+  }
+}

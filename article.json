@@ -12,7 +12,7 @@
   "method": "For each condition, each workflow had ten slots. Data-first ranked 16,239 genes by absolute paired median on the discovery assay used by the first checker. Synthory and Luna each used 24 abstracts per condition with different retrieval methods and prompts. The second check used separate expression datasets.",
   "results": "Across acne, alopecia areata and vitiligo, data-first, Synthory and Luna accepted 30, 18 and six nominations per 30 offered slots. Respectively 29, three and two passed discovery. Then 20, three and two passed both stages. Excluding acne left 10, one and one per 20 slots.",
   "limit": "Data-first ranked genes with the assay used for the first check. The literature workflows had different retrieval and prompting. There were three condition comparisons. Genes share donors and biology. Acne donor overlap remains unresolved. A general ranking advantage cannot be estimated here.",
-  "checks": "Counting agreement with the validation rule alone produced 21, five and two. This includes LYG2 for data-first and ICAM1 and MX1 for Synthory. The stage summary counts first failures. Among accepted nominations, zero, four and two lacked validation measurements even though no first failure was coded that way.",
+  "checks": "Counting agreement with the validation rule alone produced 21, five and two. In alopecia areata this includes LYG2 for data-first and ICAM1 and MX1 for Synthory. The original stage summary counts first failures. Among accepted nominations, zero, four and two were unavailable under the frozen mapping and measurement rules even though no first failure was coded that way.",
   "refs": [
     [
       "GSE53795 · Acne · discovery",

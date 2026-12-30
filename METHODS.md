@@ -21,3 +21,9 @@ For every donor take lesion minus nonlesion. Rank the 16,239 genes within each d
 Report the complete slot funnel. Missing validation measurements are counted across accepted nominations regardless of an earlier failure. Validation alone and exclusion of acne are descriptive checks. The three conditions are the units of comparison. Genes share donors and pathways. No independent-trial or clinical-effect interpretation of the 90 slots is supported.
 
 See [input digests](inputs.json), [implementation](study.py) and [results by condition](docs/evidence.json).
+
+## Slot ledger
+
+The results include the first disposition and an independent missing-validation flag for every offered slot. For measurements, medians and agreement fractions are recorded to ten decimal places after applying the rules at full precision. The original sign-test diagnostics are outside this release. In alopecia areata, LYG2, ICAM1 and MX1 matched the proposed direction at validation alone. Acne ICAM1 is a separate nomination.
+
+The frozen selections exclude late acne papules, use baseline samples for the alopecia validation and exclude incomplete pairs and ambiguous repeated codes in GSE311770. The roster is an input, so a complete reconstruction of these selection decisions requires reviewing the GEO metadata separately.

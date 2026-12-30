@@ -99,6 +99,7 @@ def run(files, progress):
     proposals=load(files,"nominations")
     require(len(pairs)==102 and len(proposals)==60)
     result={}
+    ledger=[]
     for i,(condition,series) in enumerate(COHORTS.items()):
         slots=[r for r in proposals if r["decision"]==condition]
         groups=[[r for r in pairs if (r["decision"],r["accession"],r["role"])==(condition,code,stage)]
@@ -118,6 +119,29 @@ def run(files, progress):
             require(sorted(int(r["slot"]) for r in offered)==list(range(1,11)))
             nominated=[r for r in offered if r["status"]=="nominated"]
             require(len({r["gene"] for r in nominated})==len(nominated))
+            for r in offered:
+                g, pred, status = r["gene"], r["original_direction"], r["status"]
+                require(status in {"nominated","empty","rejected"})
+                a=first.get(g,(0,0,"unavailable")) if status=="nominated" else (0,0,"none")
+                b=second.get(g,(0,0,"unavailable")) if status=="nominated" else (0,0,"unavailable")
+                if status!="nominated":
+                    reason=status
+                elif a[2] not in SIGN:
+                    reason="checker_"+a[2]
+                elif b[2] not in SIGN:
+                    reason="holdout_"+b[2]
+                elif b[2]!=a[2]:
+                    reason="opposite_holdout"
+                else:
+                    reason="original_confirmation" if a[2]==pred else "verified_correction"
+                entry=dict(condition=condition,arm=arm,slot=int(r["slot"]),gene=g,status=status,
+                           prediction=pred,discovery=a[2],validation=b[2],disposition=reason,
+                           validation_missing=status=="nominated" and b[2]=="unavailable")
+                for name,values in (("discovery",a),("validation",b)):
+                    if values[2] not in {"none","unavailable"}:
+                        entry[name+"_median"]=round(float(values[0]),10)
+                        entry[name+"_agreement"]=round(float(values[1]),10)
+                ledger.append(entry)
             counts=Counter()
             successes=[]
             for r in nominated:
@@ -140,4 +164,6 @@ def run(files, progress):
     result["total"]={arm:{k:sum(result[c][arm][k] for c in COHORTS)
         for k in result["acne"][arm] if k!="genes"} for arm in ARMS}
     result["excluding_acne"]={a:result["total"][a]["both"]-result["acne"][a]["both"] for a in ARMS}
+    result["slots"]=ledger
+    result["dispositions"]=dict(Counter(r["disposition"] for r in ledger))
     return result

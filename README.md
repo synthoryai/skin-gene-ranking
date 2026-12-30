@@ -50,7 +50,7 @@ Run `python -m unittest -v` for offline regression tests and `python build_page.
 
 ## Interpretation
 
-Counting agreement with the validation rule alone produced 21, five and two. This includes LYG2 for data-first and ICAM1 and MX1 for Synthory. The stage summary counts first failures. Among accepted nominations, zero, four and two lacked validation measurements even though no first failure was coded that way.
+Counting agreement with the validation rule alone produced 21, five and two. In alopecia areata this includes LYG2 for data-first and ICAM1 and MX1 for Synthory. The original stage summary counts first failures. Among accepted nominations, zero, four and two were unavailable under the frozen mapping and measurement rules even though no first failure was coded that way.
 
 Equalize access to discovery data and compare ranking methods on more independent conditions. Retain a separate literature-only use case.
 
